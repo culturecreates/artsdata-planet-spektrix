@@ -8,42 +8,6 @@
 @prefix organization: <https://spektrix.com/organization/> .
 @prefix performer: <https://spektrix.com/performer/> .
 
-<http://www.spektrix.com/earlymusicvancouver/event/10401AVGBSHGLNCJKPBDLVSHHVCQHSBNR>
-  a schema:Event;
-  schema:name "A French Baroque Christmas with Ensemble Correspondances";
-  schema:description """
-	<h1>A French Baroque Christmas with Ensemble Correspondances</h1><span><br/></span><img src=\"https://system.spektrix.com/earlymusicvancouver/files/388ac8cf-e92e-4bf5-99b7-dc76a427b73b.jpg\" /><span><br/></span><span><br/></span><span><br/></span>Written for the holy night of Christmas, Charpentier’s Midnight Mass has travelled the world. Based on traditional French Noëls, this music offers pleasure to everyone: be it through the joy of hearing a familiar tune, or of marveling at its extraordinary craftsmanship. The very simplicity of the original songs lends the entire Mass a cheerful character and a transparency that is anything but shallow, speaking instead in a language that was once profoundly universal.
-""";
-  schema:startDate "2026-12-04T19:30:00"^^xsd:dateTime;
-  schema:image <https://system.spektrix.com/earlymusicvancouver/files/388ac8cf-e92e-4bf5-99b7-dc76a427b73b.jpg>;
-  schema:location <https://spektrix.com/earlymusicvancouver/location/402AJKCLLRDNMBKMHTCGLBDHJTBPJBDNV>;
-  schema:organizer <https://spektrix.com/earlymusicvancouver/organization/early-music-vancouver>;
-  schema:url <https://www.earlymusic.bc.ca/events/a-french-baroque-christmas-with-ensemble-correspondances/>;
-  schema:offers _:fcb49eb46f554afa8009a584ee5fff3a4032;
-  schema:duration "PT60M";
-  schema:endDate "2026-12-04T20:30:00"^^xsd:dateTime .
-
-<https://spektrix.com/earlymusicvancouver/organization/early-music-vancouver> a schema:Organization;
-  schema:name "Early Music Vancouver";
-  schema:sameAs <http://kg.artsdata.ca/resource/K10-351> .
-
-_:fcb49eb46f554afa8009a584ee5fff3a4032 a schema:AggregateOffer;
-  schema:lowPrice "15.0";
-  schema:priceCurrency "CAD" .
-
-<https://spektrix.com/earlymusicvancouver/location/402AJKCLLRDNMBKMHTCGLBDHJTBPJBDNV>
-  a schema:Place;
-  schema:name "Chan Centre";
-  schema:address <https://spektrix.com/earlymusicvancouver/address/402AJKCLLRDNMBKMHTCGLBDHJTBPJBDNV> .
-
-<https://spektrix.com/earlymusicvancouver/address/402AJKCLLRDNMBKMHTCGLBDHJTBPJBDNV>
-  a schema:PostalAddress;
-  schema:streetAddress "6265 Crescent Rd";
-  schema:addressLocality "Vancouver";
-  schema:addressRegion "BC";
-  schema:postalCode "V6T 1Z1";
-  schema:addressCountry "CA" .
-
 <http://www.spektrix.com/earlymusicvancouver/event/10201AJHJGJMTBHDNGMTSMTVVGPNSHHLL>
   a schema:Event;
   schema:name "A Little Night Music with Mozart ";
@@ -55,11 +19,15 @@ _:fcb49eb46f554afa8009a584ee5fff3a4032 a schema:AggregateOffer;
   schema:location <https://spektrix.com/earlymusicvancouver/location/401ANPJQJQPQMRSBDNMVNLSPGTRBVQVRH>;
   schema:organizer <https://spektrix.com/earlymusicvancouver/organization/early-music-vancouver>;
   schema:url <https://www.earlymusic.bc.ca/events/a-little-night-music-with-mozart/>;
-  schema:offers _:fcb49eb46f554afa8009a584ee5fff3a4033;
+  schema:offers _:1abd0391931e4ea49e17e4494a8b354d4035;
   schema:duration "PT60M";
   schema:endDate "2026-10-17T20:30:00"^^xsd:dateTime .
 
-_:fcb49eb46f554afa8009a584ee5fff3a4033 a schema:AggregateOffer;
+<https://spektrix.com/earlymusicvancouver/organization/early-music-vancouver> a schema:Organization;
+  schema:name "Early Music Vancouver";
+  schema:sameAs <http://kg.artsdata.ca/resource/K10-351> .
+
+_:1abd0391931e4ea49e17e4494a8b354d4035 a schema:AggregateOffer;
   schema:lowPrice "15.0";
   schema:priceCurrency "CAD" .
 
@@ -87,11 +55,11 @@ _:fcb49eb46f554afa8009a584ee5fff3a4033 a schema:AggregateOffer;
   schema:location <https://spektrix.com/earlymusicvancouver/location/401ANPJQJQPQMRSBDNMVNLSPGTRBVQVRH>;
   schema:organizer <https://spektrix.com/earlymusicvancouver/organization/early-music-vancouver>;
   schema:url <https://www.earlymusic.bc.ca/events/amanda-forsythe-opera-prima-tormento-seicento/>;
-  schema:offers _:fcb49eb46f554afa8009a584ee5fff3a4034;
+  schema:offers _:1abd0391931e4ea49e17e4494a8b354d4036;
   schema:duration "PT60M";
   schema:endDate "2027-01-22T20:30:00"^^xsd:dateTime .
 
-_:fcb49eb46f554afa8009a584ee5fff3a4034 a schema:AggregateOffer;
+_:1abd0391931e4ea49e17e4494a8b354d4036 a schema:AggregateOffer;
   schema:lowPrice "15.0";
   schema:priceCurrency "CAD" .
 
@@ -106,11 +74,11 @@ _:fcb49eb46f554afa8009a584ee5fff3a4034 a schema:AggregateOffer;
   schema:location <https://spektrix.com/earlymusicvancouver/location/401ANPJQJQPQMRSBDNMVNLSPGTRBVQVRH>;
   schema:organizer <https://spektrix.com/earlymusicvancouver/organization/early-music-vancouver>;
   schema:url <https://www.earlymusic.bc.ca/events/blind-mans-bluff-concerto-di-margherita/>;
-  schema:offers _:fcb49eb46f554afa8009a584ee5fff3a4035;
+  schema:offers _:1abd0391931e4ea49e17e4494a8b354d4037;
   schema:duration "PT60M";
   schema:endDate "2026-10-02T20:30:00"^^xsd:dateTime .
 
-_:fcb49eb46f554afa8009a584ee5fff3a4035 a schema:AggregateOffer;
+_:1abd0391931e4ea49e17e4494a8b354d4037 a schema:AggregateOffer;
   schema:lowPrice "15.0";
   schema:priceCurrency "CAD" .
 
@@ -125,13 +93,26 @@ _:fcb49eb46f554afa8009a584ee5fff3a4035 a schema:AggregateOffer;
   schema:location <https://spektrix.com/earlymusicvancouver/location/402AJKCLLRDNMBKMHTCGLBDHJTBPJBDNV>;
   schema:organizer <https://spektrix.com/earlymusicvancouver/organization/early-music-vancouver>;
   schema:url <https://www.earlymusic.bc.ca/events/festive-cantatas-gloria-with-vivaldi-bach/>;
-  schema:offers _:fcb49eb46f554afa8009a584ee5fff3a4036;
+  schema:offers _:1abd0391931e4ea49e17e4494a8b354d4038;
   schema:duration "PT60M";
   schema:endDate "2026-12-20T16:00:00"^^xsd:dateTime .
 
-_:fcb49eb46f554afa8009a584ee5fff3a4036 a schema:AggregateOffer;
+_:1abd0391931e4ea49e17e4494a8b354d4038 a schema:AggregateOffer;
   schema:lowPrice "15.0";
   schema:priceCurrency "CAD" .
+
+<https://spektrix.com/earlymusicvancouver/location/402AJKCLLRDNMBKMHTCGLBDHJTBPJBDNV>
+  a schema:Place;
+  schema:name "Chan Centre";
+  schema:address <https://spektrix.com/earlymusicvancouver/address/402AJKCLLRDNMBKMHTCGLBDHJTBPJBDNV> .
+
+<https://spektrix.com/earlymusicvancouver/address/402AJKCLLRDNMBKMHTCGLBDHJTBPJBDNV>
+  a schema:PostalAddress;
+  schema:streetAddress "6265 Crescent Rd";
+  schema:addressLocality "Vancouver";
+  schema:addressRegion "BC";
+  schema:postalCode "V6T 1Z1";
+  schema:addressCountry "CA" .
 
 <http://www.spektrix.com/earlymusicvancouver/event/11201AKDDTJMTSLCSVGSKVSMSBBMJNQCH>
   a schema:Event;
@@ -144,11 +125,11 @@ _:fcb49eb46f554afa8009a584ee5fff3a4036 a schema:AggregateOffer;
   schema:location <https://spektrix.com/earlymusicvancouver/location/402AJKCLLRDNMBKMHTCGLBDHJTBPJBDNV>;
   schema:organizer <https://spektrix.com/earlymusicvancouver/organization/early-music-vancouver>;
   schema:url <https://www.earlymusic.bc.ca/events/handels-la-resurrezione-with-pbo/>;
-  schema:offers _:fcb49eb46f554afa8009a584ee5fff3a4037;
+  schema:offers _:1abd0391931e4ea49e17e4494a8b354d4039;
   schema:duration "PT60M";
   schema:endDate "2027-03-25T20:30:00"^^xsd:dateTime .
 
-_:fcb49eb46f554afa8009a584ee5fff3a4037 a schema:AggregateOffer;
+_:1abd0391931e4ea49e17e4494a8b354d4039 a schema:AggregateOffer;
   schema:lowPrice "15.0";
   schema:priceCurrency "CAD" .
 
@@ -163,11 +144,11 @@ _:fcb49eb46f554afa8009a584ee5fff3a4037 a schema:AggregateOffer;
   schema:location <https://spektrix.com/earlymusicvancouver/location/401ANPJQJQPQMRSBDNMVNLSPGTRBVQVRH>;
   schema:organizer <https://spektrix.com/earlymusicvancouver/organization/early-music-vancouver>;
   schema:url <https://www.earlymusic.bc.ca/events/moonlit-mozart-with-les-delices/>;
-  schema:offers _:fcb49eb46f554afa8009a584ee5fff3a4038;
+  schema:offers _:1abd0391931e4ea49e17e4494a8b354d4040;
   schema:duration "PT60M";
   schema:endDate "2027-02-20T20:30:00"^^xsd:dateTime .
 
-_:fcb49eb46f554afa8009a584ee5fff3a4038 a schema:AggregateOffer;
+_:1abd0391931e4ea49e17e4494a8b354d4040 a schema:AggregateOffer;
   schema:lowPrice "15.0";
   schema:priceCurrency "CAD" .
 
@@ -182,11 +163,11 @@ _:fcb49eb46f554afa8009a584ee5fff3a4038 a schema:AggregateOffer;
   schema:location <https://spektrix.com/earlymusicvancouver/location/401ANPJQJQPQMRSBDNMVNLSPGTRBVQVRH>;
   schema:organizer <https://spektrix.com/earlymusicvancouver/organization/early-music-vancouver>;
   schema:url <https://www.earlymusic.bc.ca/events/music-for-the-little-ice-age/>;
-  schema:offers _:fcb49eb46f554afa8009a584ee5fff3a4039;
+  schema:offers _:1abd0391931e4ea49e17e4494a8b354d4041;
   schema:duration "PT60M";
   schema:endDate "2026-09-18T20:30:00"^^xsd:dateTime .
 
-_:fcb49eb46f554afa8009a584ee5fff3a4039 a schema:AggregateOffer;
+_:1abd0391931e4ea49e17e4494a8b354d4041 a schema:AggregateOffer;
   schema:lowPrice "15.0";
   schema:priceCurrency "CAD" .
 
@@ -201,11 +182,11 @@ _:fcb49eb46f554afa8009a584ee5fff3a4039 a schema:AggregateOffer;
   schema:location <https://spektrix.com/earlymusicvancouver/location/401ANPJQJQPQMRSBDNMVNLSPGTRBVQVRH>;
   schema:organizer <https://spektrix.com/earlymusicvancouver/organization/early-music-vancouver>;
   schema:url <https://www.earlymusic.bc.ca/events/songs-from-the-mayflower-with-menestrel/>;
-  schema:offers _:fcb49eb46f554afa8009a584ee5fff3a4040;
+  schema:offers _:1abd0391931e4ea49e17e4494a8b354d4042;
   schema:duration "PT60M";
   schema:endDate "2027-04-30T20:30:00"^^xsd:dateTime .
 
-_:fcb49eb46f554afa8009a584ee5fff3a4040 a schema:AggregateOffer;
+_:1abd0391931e4ea49e17e4494a8b354d4042 a schema:AggregateOffer;
   schema:lowPrice "15.0";
   schema:priceCurrency "CAD" .
 
@@ -220,11 +201,11 @@ _:fcb49eb46f554afa8009a584ee5fff3a4040 a schema:AggregateOffer;
   schema:location <https://spektrix.com/earlymusicvancouver/location/402AJKCLLRDNMBKMHTCGLBDHJTBPJBDNV>;
   schema:organizer <https://spektrix.com/earlymusicvancouver/organization/early-music-vancouver>;
   schema:url <https://www.earlymusic.bc.ca/events/the-magic-of-monteverdi-with-les-arts-florissants/>;
-  schema:offers _:fcb49eb46f554afa8009a584ee5fff3a4041;
+  schema:offers _:1abd0391931e4ea49e17e4494a8b354d4043;
   schema:duration "PT60M";
   schema:endDate "2026-11-17T20:30:00"^^xsd:dateTime .
 
-_:fcb49eb46f554afa8009a584ee5fff3a4041 a schema:AggregateOffer;
+_:1abd0391931e4ea49e17e4494a8b354d4043 a schema:AggregateOffer;
   schema:lowPrice "15.0";
   schema:priceCurrency "CAD" .
 
@@ -239,10 +220,10 @@ _:fcb49eb46f554afa8009a584ee5fff3a4041 a schema:AggregateOffer;
   schema:location <https://spektrix.com/earlymusicvancouver/location/401ANPJQJQPQMRSBDNMVNLSPGTRBVQVRH>;
   schema:organizer <https://spektrix.com/earlymusicvancouver/organization/early-music-vancouver>;
   schema:url <https://www.earlymusic.bc.ca/events/the-rise-of-european-music/>;
-  schema:offers _:fcb49eb46f554afa8009a584ee5fff3a4042;
+  schema:offers _:1abd0391931e4ea49e17e4494a8b354d4044;
   schema:duration "PT60M";
   schema:endDate "2027-03-12T20:30:00"^^xsd:dateTime .
 
-_:fcb49eb46f554afa8009a584ee5fff3a4042 a schema:AggregateOffer;
+_:1abd0391931e4ea49e17e4494a8b354d4044 a schema:AggregateOffer;
   schema:lowPrice "15.0";
   schema:priceCurrency "CAD" .

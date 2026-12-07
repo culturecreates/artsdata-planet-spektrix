@@ -8,36 +8,6 @@
 @prefix organization: <https://spektrix.com/organization/> .
 @prefix performer: <https://spektrix.com/performer/> .
 
-<http://www.spektrix.com/vancouverrecitalsociety/event/8001ARTDCCTGLQPKPGKVDJPJMKTGHTJJP>
-  a schema:Event;
-  schema:name "Andras Schiff ";
-  schema:description """
-	<span class=\"ItalicText\">Please note that Sir Andras Schiff's recital is <span class=\"BoldText\">not</span> included in the multibuy offer.</span><span><br/></span><span><br/></span><span class=\"BoldText\">RU35</span> and <span class=\"BoldText\">Youth Tickets</span> are <span class=\"BoldText\">SOLD OUT</span> for this concert.
-""";
-  schema:startDate "2026-12-06T15:00:00"^^xsd:dateTime;
-  schema:image <https://system.spektrix.com/vancouverrecitalsociety/files/b2c7a994-19a9-4288-91a6-4aef87816582.jpeg>;
-  schema:location <https://spektrix.com/vancouverrecitalsociety/location/1201AQKTLDJVPVNVGVNTLHSSDPLSGRGBT>;
-  schema:organizer <https://spektrix.com/vancouverrecitalsociety/organization/vancouver-recital-society>;
-  schema:duration "PT120M";
-  schema:endDate "2026-12-06T17:00:00"^^xsd:dateTime .
-
-<https://spektrix.com/vancouverrecitalsociety/organization/vancouver-recital-society>
-  a schema:Organization;
-  schema:name "Vancouver Recital Society";
-  schema:sameAs <http://kg.artsdata.ca/resource/K10-348> .
-
-<https://spektrix.com/vancouverrecitalsociety/location/1201AQKTLDJVPVNVGVNTLHSSDPLSGRGBT>
-  a schema:Place;
-  schema:name "Roy Barnett Hall";
-  schema:address <https://spektrix.com/vancouverrecitalsociety/address/1201AQKTLDJVPVNVGVNTLHSSDPLSGRGBT> .
-
-<https://spektrix.com/vancouverrecitalsociety/address/1201AQKTLDJVPVNVGVNTLHSSDPLSGRGBT>
-  a schema:PostalAddress;
-  schema:streetAddress "6361 Memorial Rd";
-  schema:addressLocality "Vancouver";
-  schema:addressRegion "BC";
-  schema:addressCountry "CA" .
-
 <http://www.spektrix.com/vancouverrecitalsociety/event/6801ABTVLJRVPSSSGRNRDNBVDKGKTRLVM>
   a schema:Event;
   schema:name "Arielle Beck";
@@ -48,11 +18,16 @@
   schema:image <https://system.spektrix.com/vancouverrecitalsociety/files/f6c11384-0682-492a-8d5a-f1ef1aec662d.jpg>;
   schema:location <https://spektrix.com/vancouverrecitalsociety/location/601APNNMRMBJQQPBSCNQGQHGKKCRPSSGN>;
   schema:organizer <https://spektrix.com/vancouverrecitalsociety/organization/vancouver-recital-society>;
-  schema:offers _:fcb49eb46f554afa8009a584ee5fff3a6951;
+  schema:offers _:1abd0391931e4ea49e17e4494a8b354d6963;
   schema:duration "PT120M";
   schema:endDate "2027-01-24T17:00:00"^^xsd:dateTime .
 
-_:fcb49eb46f554afa8009a584ee5fff3a6951 a schema:AggregateOffer;
+<https://spektrix.com/vancouverrecitalsociety/organization/vancouver-recital-society>
+  a schema:Organization;
+  schema:name "Vancouver Recital Society";
+  schema:sameAs <http://kg.artsdata.ca/resource/K10-348> .
+
+_:1abd0391931e4ea49e17e4494a8b354d6963 a schema:AggregateOffer;
   schema:url <https://purchase.vanrecital.com/EventAvailability?WebEventId=%7BwebEventId%7D>;
   schema:lowPrice "30.0";
   schema:priceCurrency "CAD" .
@@ -80,11 +55,11 @@ _:fcb49eb46f554afa8009a584ee5fff3a6951 a schema:AggregateOffer;
   schema:image <https://system.spektrix.com/vancouverrecitalsociety/files/d4b24f3e-6232-48d0-9c40-ae7ea32fa20d.jpeg>;
   schema:location <https://spektrix.com/vancouverrecitalsociety/location/601APNNMRMBJQQPBSCNQGQHGKKCRPSSGN>;
   schema:organizer <https://spektrix.com/vancouverrecitalsociety/organization/vancouver-recital-society>;
-  schema:offers _:fcb49eb46f554afa8009a584ee5fff3a6952;
+  schema:offers _:1abd0391931e4ea49e17e4494a8b354d6964;
   schema:duration "PT120M";
   schema:endDate "2027-02-28T17:00:00"^^xsd:dateTime .
 
-_:fcb49eb46f554afa8009a584ee5fff3a6952 a schema:AggregateOffer;
+_:1abd0391931e4ea49e17e4494a8b354d6964 a schema:AggregateOffer;
   schema:url <https://purchase.vanrecital.com/EventAvailability?WebEventId=%7BwebEventId%7D>;
   schema:lowPrice "30.0";
   schema:priceCurrency "CAD" .
@@ -99,11 +74,11 @@ _:fcb49eb46f554afa8009a584ee5fff3a6952 a schema:AggregateOffer;
   schema:image <https://system.spektrix.com/vancouverrecitalsociety/files/beabbfa8-8917-4da1-8139-f57dc5f98fdb.jpg>;
   schema:location <https://spektrix.com/vancouverrecitalsociety/location/601APNNMRMBJQQPBSCNQGQHGKKCRPSSGN>;
   schema:organizer <https://spektrix.com/vancouverrecitalsociety/organization/vancouver-recital-society>;
-  schema:offers _:fcb49eb46f554afa8009a584ee5fff3a6953;
+  schema:offers _:1abd0391931e4ea49e17e4494a8b354d6965;
   schema:duration "PT120M";
   schema:endDate "2027-03-07T17:00:00"^^xsd:dateTime .
 
-_:fcb49eb46f554afa8009a584ee5fff3a6953 a schema:AggregateOffer;
+_:1abd0391931e4ea49e17e4494a8b354d6965 a schema:AggregateOffer;
   schema:url <https://purchase.vanrecital.com/EventAvailability?WebEventId=%7BwebEventId%7D>;
   schema:lowPrice "30.0";
   schema:priceCurrency "CAD" .
@@ -118,11 +93,11 @@ _:fcb49eb46f554afa8009a584ee5fff3a6953 a schema:AggregateOffer;
   schema:image <https://system.spektrix.com/vancouverrecitalsociety/files/f51c7817-4a6c-4896-b1cf-9b43ee40a779.jpeg>;
   schema:location <https://spektrix.com/vancouverrecitalsociety/location/601APNNMRMBJQQPBSCNQGQHGKKCRPSSGN>;
   schema:organizer <https://spektrix.com/vancouverrecitalsociety/organization/vancouver-recital-society>;
-  schema:offers _:fcb49eb46f554afa8009a584ee5fff3a6954;
+  schema:offers _:1abd0391931e4ea49e17e4494a8b354d6966;
   schema:duration "PT120M";
   schema:endDate "2027-02-21T17:00:00"^^xsd:dateTime .
 
-_:fcb49eb46f554afa8009a584ee5fff3a6954 a schema:AggregateOffer;
+_:1abd0391931e4ea49e17e4494a8b354d6966 a schema:AggregateOffer;
   schema:url <https://purchase.vanrecital.com/EventAvailability?WebEventId=%7BwebEventId%7D>;
   schema:lowPrice "30.0";
   schema:priceCurrency "CAD" .
@@ -137,11 +112,11 @@ _:fcb49eb46f554afa8009a584ee5fff3a6954 a schema:AggregateOffer;
   schema:image <https://system.spektrix.com/vancouverrecitalsociety/files/21aa0812-5593-46ad-86bc-25edf9f2719f.jpeg>;
   schema:location <https://spektrix.com/vancouverrecitalsociety/location/601APNNMRMBJQQPBSCNQGQHGKKCRPSSGN>;
   schema:organizer <https://spektrix.com/vancouverrecitalsociety/organization/vancouver-recital-society>;
-  schema:offers _:fcb49eb46f554afa8009a584ee5fff3a6955;
+  schema:offers _:1abd0391931e4ea49e17e4494a8b354d6967;
   schema:duration "PT120M";
   schema:endDate "2027-04-08T21:30:00"^^xsd:dateTime .
 
-_:fcb49eb46f554afa8009a584ee5fff3a6955 a schema:AggregateOffer;
+_:1abd0391931e4ea49e17e4494a8b354d6967 a schema:AggregateOffer;
   schema:url <https://purchase.vanrecital.com/EventAvailability?WebEventId=%7BwebEventId%7D>;
   schema:lowPrice "30.0";
   schema:priceCurrency "CAD" .
@@ -156,11 +131,11 @@ _:fcb49eb46f554afa8009a584ee5fff3a6955 a schema:AggregateOffer;
   schema:image <https://system.spektrix.com/vancouverrecitalsociety/files/4e83fa5c-6e06-4501-a308-b1017ef6b86c.jpg>;
   schema:location <https://spektrix.com/vancouverrecitalsociety/location/201AGBHDRLQHNHPHKKMPKLGPMDRDTDMVL>;
   schema:organizer <https://spektrix.com/vancouverrecitalsociety/organization/vancouver-recital-society>;
-  schema:offers _:fcb49eb46f554afa8009a584ee5fff3a6956;
+  schema:offers _:1abd0391931e4ea49e17e4494a8b354d6968;
   schema:duration "PT120M";
   schema:endDate "2026-11-08T17:00:00"^^xsd:dateTime .
 
-_:fcb49eb46f554afa8009a584ee5fff3a6956 a schema:AggregateOffer;
+_:1abd0391931e4ea49e17e4494a8b354d6968 a schema:AggregateOffer;
   schema:url <https://purchase.vanrecital.com/EventAvailability?WebEventId=%7BwebEventId%7D>;
   schema:lowPrice "68.0";
   schema:priceCurrency "CAD" .
@@ -188,11 +163,11 @@ _:fcb49eb46f554afa8009a584ee5fff3a6956 a schema:AggregateOffer;
   schema:image <https://system.spektrix.com/vancouverrecitalsociety/files/32b9fd99-39f2-41f2-9f22-d78709e8db75.jpeg>;
   schema:location <https://spektrix.com/vancouverrecitalsociety/location/601APNNMRMBJQQPBSCNQGQHGKKCRPSSGN>;
   schema:organizer <https://spektrix.com/vancouverrecitalsociety/organization/vancouver-recital-society>;
-  schema:offers _:fcb49eb46f554afa8009a584ee5fff3a6957;
+  schema:offers _:1abd0391931e4ea49e17e4494a8b354d6969;
   schema:duration "PT120M";
   schema:endDate "2026-10-18T17:00:00"^^xsd:dateTime .
 
-_:fcb49eb46f554afa8009a584ee5fff3a6957 a schema:AggregateOffer;
+_:1abd0391931e4ea49e17e4494a8b354d6969 a schema:AggregateOffer;
   schema:url <https://purchase.vanrecital.com/EventAvailability?WebEventId=%7BwebEventId%7D>;
   schema:lowPrice "30.0";
   schema:priceCurrency "CAD" .
@@ -207,14 +182,26 @@ _:fcb49eb46f554afa8009a584ee5fff3a6957 a schema:AggregateOffer;
   schema:image <https://system.spektrix.com/vancouverrecitalsociety/files/994e1379-b8a7-4e30-897a-95c7cb054c59.jpeg>;
   schema:location <https://spektrix.com/vancouverrecitalsociety/location/1201AQKTLDJVPVNVGVNTLHSSDPLSGRGBT>;
   schema:organizer <https://spektrix.com/vancouverrecitalsociety/organization/vancouver-recital-society>;
-  schema:offers _:fcb49eb46f554afa8009a584ee5fff3a6958;
+  schema:offers _:1abd0391931e4ea49e17e4494a8b354d6970;
   schema:duration "PT80M";
   schema:endDate "2026-11-15T16:20:00"^^xsd:dateTime .
 
-_:fcb49eb46f554afa8009a584ee5fff3a6958 a schema:AggregateOffer;
+_:1abd0391931e4ea49e17e4494a8b354d6970 a schema:AggregateOffer;
   schema:url <https://purchase.vanrecital.com/EventAvailability?WebEventId=%7BwebEventId%7D>;
   schema:lowPrice "68.0";
   schema:priceCurrency "CAD" .
+
+<https://spektrix.com/vancouverrecitalsociety/location/1201AQKTLDJVPVNVGVNTLHSSDPLSGRGBT>
+  a schema:Place;
+  schema:name "Roy Barnett Hall";
+  schema:address <https://spektrix.com/vancouverrecitalsociety/address/1201AQKTLDJVPVNVGVNTLHSSDPLSGRGBT> .
+
+<https://spektrix.com/vancouverrecitalsociety/address/1201AQKTLDJVPVNVGVNTLHSSDPLSGRGBT>
+  a schema:PostalAddress;
+  schema:streetAddress "6361 Memorial Rd";
+  schema:addressLocality "Vancouver";
+  schema:addressRegion "BC";
+  schema:addressCountry "CA" .
 
 <http://www.spektrix.com/vancouverrecitalsociety/event/7801ATTBPVLSHPLVGKMJNMMDGBTHMPBTK>
   a schema:Event;
@@ -226,11 +213,11 @@ _:fcb49eb46f554afa8009a584ee5fff3a6958 a schema:AggregateOffer;
   schema:image <https://system.spektrix.com/vancouverrecitalsociety/files/5a1b732f-74bb-4bb0-9436-2ec421fb5ce9.jpg>;
   schema:location <https://spektrix.com/vancouverrecitalsociety/location/601APNNMRMBJQQPBSCNQGQHGKKCRPSSGN>;
   schema:organizer <https://spektrix.com/vancouverrecitalsociety/organization/vancouver-recital-society>;
-  schema:offers _:fcb49eb46f554afa8009a584ee5fff3a6959;
+  schema:offers _:1abd0391931e4ea49e17e4494a8b354d6971;
   schema:duration "PT120M";
   schema:endDate "2027-04-11T17:00:00"^^xsd:dateTime .
 
-_:fcb49eb46f554afa8009a584ee5fff3a6959 a schema:AggregateOffer;
+_:1abd0391931e4ea49e17e4494a8b354d6971 a schema:AggregateOffer;
   schema:url <https://purchase.vanrecital.com/EventAvailability?WebEventId=%7BwebEventId%7D>;
   schema:lowPrice "30.0";
   schema:priceCurrency "CAD" .
@@ -245,11 +232,11 @@ _:fcb49eb46f554afa8009a584ee5fff3a6959 a schema:AggregateOffer;
   schema:image <https://system.spektrix.com/vancouverrecitalsociety/files/2d09ea6f-926d-4db9-ac0f-ef9bd965a711.jpg>;
   schema:location <https://spektrix.com/vancouverrecitalsociety/location/401ANPJQJQPQMRSBDNMVNLSPGTRBVQVRH>;
   schema:organizer <https://spektrix.com/vancouverrecitalsociety/organization/vancouver-recital-society>;
-  schema:offers _:fcb49eb46f554afa8009a584ee5fff3a6960;
+  schema:offers _:1abd0391931e4ea49e17e4494a8b354d6972;
   schema:duration "PT90M";
   schema:endDate "2026-11-29T16:30:00"^^xsd:dateTime .
 
-_:fcb49eb46f554afa8009a584ee5fff3a6960 a schema:AggregateOffer;
+_:1abd0391931e4ea49e17e4494a8b354d6972 a schema:AggregateOffer;
   schema:url <https://purchase.vanrecital.com/EventAvailability?WebEventId=%7BwebEventId%7D>;
   schema:lowPrice "30.0";
   schema:priceCurrency "CAD" .
@@ -277,11 +264,11 @@ _:fcb49eb46f554afa8009a584ee5fff3a6960 a schema:AggregateOffer;
   schema:image <https://system.spektrix.com/vancouverrecitalsociety/files/cdc2bfde-3c78-43c6-8047-15b78acf0da5.jpeg>;
   schema:location <https://spektrix.com/vancouverrecitalsociety/location/601APNNMRMBJQQPBSCNQGQHGKKCRPSSGN>;
   schema:organizer <https://spektrix.com/vancouverrecitalsociety/organization/vancouver-recital-society>;
-  schema:offers _:fcb49eb46f554afa8009a584ee5fff3a6961;
+  schema:offers _:1abd0391931e4ea49e17e4494a8b354d6973;
   schema:duration "PT120M";
   schema:endDate "2027-03-14T17:00:00"^^xsd:dateTime .
 
-_:fcb49eb46f554afa8009a584ee5fff3a6961 a schema:AggregateOffer;
+_:1abd0391931e4ea49e17e4494a8b354d6973 a schema:AggregateOffer;
   schema:url <https://purchase.vanrecital.com/EventAvailability?WebEventId=%7BwebEventId%7D>;
   schema:lowPrice "30.0";
   schema:priceCurrency "CAD" .
@@ -296,11 +283,11 @@ _:fcb49eb46f554afa8009a584ee5fff3a6961 a schema:AggregateOffer;
   schema:image <https://system.spektrix.com/vancouverrecitalsociety/files/b7804d02-f046-43a5-aa69-d1f8d6704928.jpeg>;
   schema:location <https://spektrix.com/vancouverrecitalsociety/location/401ANPJQJQPQMRSBDNMVNLSPGTRBVQVRH>;
   schema:organizer <https://spektrix.com/vancouverrecitalsociety/organization/vancouver-recital-society>;
-  schema:offers _:fcb49eb46f554afa8009a584ee5fff3a6962;
+  schema:offers _:1abd0391931e4ea49e17e4494a8b354d6974;
   schema:duration "PT120M";
   schema:endDate "2027-05-01T21:30:00"^^xsd:dateTime .
 
-_:fcb49eb46f554afa8009a584ee5fff3a6962 a schema:AggregateOffer;
+_:1abd0391931e4ea49e17e4494a8b354d6974 a schema:AggregateOffer;
   schema:url <https://purchase.vanrecital.com/EventAvailability?WebEventId=%7BwebEventId%7D>;
   schema:lowPrice "30.0";
   schema:priceCurrency "CAD" .
@@ -314,11 +301,11 @@ _:fcb49eb46f554afa8009a584ee5fff3a6962 a schema:AggregateOffer;
   schema:startDate "2026-11-01T15:00:00"^^xsd:dateTime;
   schema:location <https://spektrix.com/vancouverrecitalsociety/location/601APNNMRMBJQQPBSCNQGQHGKKCRPSSGN>;
   schema:organizer <https://spektrix.com/vancouverrecitalsociety/organization/vancouver-recital-society>;
-  schema:offers _:fcb49eb46f554afa8009a584ee5fff3a6963;
+  schema:offers _:1abd0391931e4ea49e17e4494a8b354d6975;
   schema:duration "PT120M";
   schema:endDate "2026-11-01T17:00:00"^^xsd:dateTime .
 
-_:fcb49eb46f554afa8009a584ee5fff3a6963 a schema:AggregateOffer;
+_:1abd0391931e4ea49e17e4494a8b354d6975 a schema:AggregateOffer;
   schema:url <https://purchase.vanrecital.com/EventAvailability?WebEventId=%7BwebEventId%7D>;
   schema:lowPrice "30.0";
   schema:priceCurrency "CAD" .
@@ -333,11 +320,11 @@ _:fcb49eb46f554afa8009a584ee5fff3a6963 a schema:AggregateOffer;
   schema:image <https://system.spektrix.com/vancouverrecitalsociety/files/8e6fc3af-0c0a-4d3c-9372-d3ec4ffd2c1b.jpeg>;
   schema:location <https://spektrix.com/vancouverrecitalsociety/location/601APNNMRMBJQQPBSCNQGQHGKKCRPSSGN>;
   schema:organizer <https://spektrix.com/vancouverrecitalsociety/organization/vancouver-recital-society>;
-  schema:offers _:fcb49eb46f554afa8009a584ee5fff3a6964;
+  schema:offers _:1abd0391931e4ea49e17e4494a8b354d6976;
   schema:duration "PT120M";
   schema:endDate "2026-09-27T17:00:00"^^xsd:dateTime .
 
-_:fcb49eb46f554afa8009a584ee5fff3a6964 a schema:AggregateOffer;
+_:1abd0391931e4ea49e17e4494a8b354d6976 a schema:AggregateOffer;
   schema:url <https://purchase.vanrecital.com/EventAvailability?WebEventId=Minsoo>;
   schema:lowPrice "30.0";
   schema:priceCurrency "CAD" .
@@ -352,11 +339,11 @@ _:fcb49eb46f554afa8009a584ee5fff3a6964 a schema:AggregateOffer;
   schema:image <https://system.spektrix.com/vancouverrecitalsociety/files/61ecad7c-3035-4e69-b4eb-c252539587e9.jpg>;
   schema:location <https://spektrix.com/vancouverrecitalsociety/location/601APNNMRMBJQQPBSCNQGQHGKKCRPSSGN>;
   schema:organizer <https://spektrix.com/vancouverrecitalsociety/organization/vancouver-recital-society>;
-  schema:offers _:fcb49eb46f554afa8009a584ee5fff3a6965;
+  schema:offers _:1abd0391931e4ea49e17e4494a8b354d6977;
   schema:duration "PT120M";
   schema:endDate "2027-02-07T17:00:00"^^xsd:dateTime .
 
-_:fcb49eb46f554afa8009a584ee5fff3a6965 a schema:AggregateOffer;
+_:1abd0391931e4ea49e17e4494a8b354d6977 a schema:AggregateOffer;
   schema:url <https://purchase.vanrecital.com/EventAvailability?WebEventId=%7BwebEventId%7D>;
   schema:lowPrice "30.0";
   schema:priceCurrency "CAD" .
@@ -371,11 +358,11 @@ _:fcb49eb46f554afa8009a584ee5fff3a6965 a schema:AggregateOffer;
   schema:image <https://system.spektrix.com/vancouverrecitalsociety/files/f27e76f1-6442-4d49-b8d4-eb936effa267.jpeg>;
   schema:location <https://spektrix.com/vancouverrecitalsociety/location/601APNNMRMBJQQPBSCNQGQHGKKCRPSSGN>;
   schema:organizer <https://spektrix.com/vancouverrecitalsociety/organization/vancouver-recital-society>;
-  schema:offers _:fcb49eb46f554afa8009a584ee5fff3a6966;
+  schema:offers _:1abd0391931e4ea49e17e4494a8b354d6978;
   schema:duration "PT120M";
   schema:endDate "2026-10-25T17:00:00"^^xsd:dateTime .
 
-_:fcb49eb46f554afa8009a584ee5fff3a6966 a schema:AggregateOffer;
+_:1abd0391931e4ea49e17e4494a8b354d6978 a schema:AggregateOffer;
   schema:url <https://purchase.vanrecital.com/EventAvailability?WebEventId=%7BwebEventId%7D>;
   schema:lowPrice "30.0";
   schema:priceCurrency "CAD" .
@@ -390,14 +377,27 @@ _:fcb49eb46f554afa8009a584ee5fff3a6966 a schema:AggregateOffer;
   schema:image <https://system.spektrix.com/vancouverrecitalsociety/files/c295c95e-b007-4d31-82fd-e3fb8ef6f3f4.jpeg>;
   schema:location <https://spektrix.com/vancouverrecitalsociety/location/601APNNMRMBJQQPBSCNQGQHGKKCRPSSGN>;
   schema:organizer <https://spektrix.com/vancouverrecitalsociety/organization/vancouver-recital-society>;
-  schema:offers _:fcb49eb46f554afa8009a584ee5fff3a6967;
+  schema:offers _:1abd0391931e4ea49e17e4494a8b354d6979;
   schema:duration "PT120M";
   schema:endDate "2027-04-18T17:00:00"^^xsd:dateTime .
 
-_:fcb49eb46f554afa8009a584ee5fff3a6967 a schema:AggregateOffer;
+_:1abd0391931e4ea49e17e4494a8b354d6979 a schema:AggregateOffer;
   schema:url <https://purchase.vanrecital.com/EventAvailability?WebEventId=%7BwebEventId%7D>;
   schema:lowPrice "30.0";
   schema:priceCurrency "CAD" .
+
+<http://www.spektrix.com/vancouverrecitalsociety/event/8001ARTDCCTGLQPKPGKVDJPJMKTGHTJJP>
+  a schema:Event;
+  schema:name "Sir András Schiff ";
+  schema:description """
+	<span class=\"ItalicText\">Please note that Sir Andras Schiff's recital is <span class=\"BoldText\">not</span> included in the multibuy offer.</span><span><br/></span><span><br/></span><span class=\"BoldText\">RU35</span> and <span class=\"BoldText\">Youth Tickets</span> are <span class=\"BoldText\">SOLD OUT</span> for this concert.
+""";
+  schema:startDate "2026-12-06T15:00:00"^^xsd:dateTime;
+  schema:image <https://system.spektrix.com/vancouverrecitalsociety/files/b2c7a994-19a9-4288-91a6-4aef87816582.jpeg>;
+  schema:location <https://spektrix.com/vancouverrecitalsociety/location/1201AQKTLDJVPVNVGVNTLHSSDPLSGRGBT>;
+  schema:organizer <https://spektrix.com/vancouverrecitalsociety/organization/vancouver-recital-society>;
+  schema:duration "PT120M";
+  schema:endDate "2026-12-06T17:00:00"^^xsd:dateTime .
 
 <http://www.spektrix.com/vancouverrecitalsociety/event/7401ABQKCMHPSMGCDJCDKPNHPKRBSBRLS>
   a schema:Event;
@@ -409,11 +409,11 @@ _:fcb49eb46f554afa8009a584ee5fff3a6967 a schema:AggregateOffer;
   schema:image <https://system.spektrix.com/vancouverrecitalsociety/files/b699f191-9d78-488d-a85b-e3d67f6809bb.jpg>;
   schema:location <https://spektrix.com/vancouverrecitalsociety/location/601APNNMRMBJQQPBSCNQGQHGKKCRPSSGN>;
   schema:organizer <https://spektrix.com/vancouverrecitalsociety/organization/vancouver-recital-society>;
-  schema:offers _:fcb49eb46f554afa8009a584ee5fff3a6968;
+  schema:offers _:1abd0391931e4ea49e17e4494a8b354d6980;
   schema:duration "PT120M";
   schema:endDate "2027-04-04T17:00:00"^^xsd:dateTime .
 
-_:fcb49eb46f554afa8009a584ee5fff3a6968 a schema:AggregateOffer;
+_:1abd0391931e4ea49e17e4494a8b354d6980 a schema:AggregateOffer;
   schema:url <https://purchase.vanrecital.com/EventAvailability?WebEventId=%7BwebEventId%7D>;
   schema:lowPrice "30.0";
   schema:priceCurrency "CAD" .
@@ -428,11 +428,11 @@ _:fcb49eb46f554afa8009a584ee5fff3a6968 a schema:AggregateOffer;
   schema:image <https://system.spektrix.com/vancouverrecitalsociety/files/ff224747-4d74-4ffa-8ec3-f71b4b31a767.jpg>;
   schema:location <https://spektrix.com/vancouverrecitalsociety/location/601APNNMRMBJQQPBSCNQGQHGKKCRPSSGN>;
   schema:organizer <https://spektrix.com/vancouverrecitalsociety/organization/vancouver-recital-society>;
-  schema:offers _:fcb49eb46f554afa8009a584ee5fff3a6969;
+  schema:offers _:1abd0391931e4ea49e17e4494a8b354d6981;
   schema:duration "PT120M";
   schema:endDate "2027-05-09T17:00:00"^^xsd:dateTime .
 
-_:fcb49eb46f554afa8009a584ee5fff3a6969 a schema:AggregateOffer;
+_:1abd0391931e4ea49e17e4494a8b354d6981 a schema:AggregateOffer;
   schema:url <https://purchase.vanrecital.com/EventAvailability?WebEventId=%7BwebEventId%7D>;
   schema:lowPrice "30.0";
   schema:priceCurrency "CAD" .
