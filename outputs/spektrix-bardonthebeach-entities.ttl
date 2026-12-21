@@ -16,11 +16,11 @@
 """;
   schema:startDate "2027-01-14T18:30:00"^^xsd:dateTime;
   schema:location <https://spektrix.com/bardonthebeach/location/1201AQKTLDJVPVNVGVNTLHSSDPLSGRGBT>;
-  schema:offers _:3158edea6fde40f68403cab77aa543ff1549;
+  schema:offers _:730e84885dc84cf78b248a6808178d011493;
   schema:duration "PT60M";
   schema:endDate "2027-01-14T19:30:00"^^xsd:dateTime .
 
-_:3158edea6fde40f68403cab77aa543ff1549 a schema:AggregateOffer;
+_:730e84885dc84cf78b248a6808178d011493 a schema:AggregateOffer;
   schema:lowPrice "365.0";
   schema:priceCurrency "CAD" .
 
@@ -44,10 +44,68 @@ _:3158edea6fde40f68403cab77aa543ff1549 a schema:AggregateOffer;
 """;
   schema:startDate "2027-01-13T18:30:00"^^xsd:dateTime;
   schema:location <https://spektrix.com/bardonthebeach/location/1201AQKTLDJVPVNVGVNTLHSSDPLSGRGBT>;
-  schema:offers _:3158edea6fde40f68403cab77aa543ff1550;
+  schema:offers _:730e84885dc84cf78b248a6808178d011494;
   schema:duration "PT60M";
   schema:endDate "2027-01-13T19:30:00"^^xsd:dateTime .
 
-_:3158edea6fde40f68403cab77aa543ff1550 a schema:AggregateOffer;
+_:730e84885dc84cf78b248a6808178d011494 a schema:AggregateOffer;
   schema:lowPrice "365.0";
   schema:priceCurrency "CAD" .
+
+<http://www.spektrix.com/bardonthebeach/event/191201ANPMKHDGNNHMNMTTCMDPCQBRGKV> a
+    schema:Event;
+  schema:name "Test Production - DO NOT BOOK";
+  schema:description """
+
+""";
+  schema:startDate "2027-01-01T19:30:00"^^xsd:dateTime;
+  schema:location <https://spektrix.com/bardonthebeach/location/801ARDQDDMGGJKKRTNTJBMCCMMBCPQKCR>;
+  schema:offers _:730e84885dc84cf78b248a6808178d011495;
+  schema:duration "PT20M";
+  schema:endDate "2027-01-01T19:50:00"^^xsd:dateTime .
+
+_:730e84885dc84cf78b248a6808178d011495 a schema:AggregateOffer;
+  schema:lowPrice "15.0";
+  schema:priceCurrency "CAD" .
+
+<https://spektrix.com/bardonthebeach/location/801ARDQDDMGGJKKRTNTJBMCCMMBCPQKCR> a
+    schema:Place;
+  schema:name "BMO Mainstage";
+  schema:address <https://spektrix.com/bardonthebeach/address/801ARDQDDMGGJKKRTNTJBMCCMMBCPQKCR> .
+
+<https://spektrix.com/bardonthebeach/address/801ARDQDDMGGJKKRTNTJBMCCMMBCPQKCR> a
+    schema:PostalAddress;
+  schema:streetAddress "1695 Whyte Ave";
+  schema:addressLocality "Vancouver";
+  schema:addressRegion "BC";
+  schema:postalCode "V6J 5C3";
+  schema:addressCountry "CA" .
+
+<http://www.spektrix.com/bardonthebeach/event/191401AMDQVNTVLNKMCVGDNMHTMHNKDNJ> a
+    schema:Event;
+  schema:name "Test Production - DO NOT BOOK";
+  schema:description """
+
+""";
+  schema:startDate "2027-01-02T19:30:00"^^xsd:dateTime;
+  schema:location <https://spektrix.com/bardonthebeach/location/1001ADGKSHLJDTDBJQTBMGLLJRLBJCMNN>;
+  schema:offers _:730e84885dc84cf78b248a6808178d011496;
+  schema:duration "PT20M";
+  schema:endDate "2027-01-02T19:50:00"^^xsd:dateTime .
+
+_:730e84885dc84cf78b248a6808178d011496 a schema:AggregateOffer;
+  schema:lowPrice "15.0";
+  schema:priceCurrency "CAD" .
+
+<https://spektrix.com/bardonthebeach/location/1001ADGKSHLJDTDBJQTBMGLLJRLBJCMNN> a
+    schema:Place;
+  schema:name "Douglas Campbell Theatre";
+  schema:address <https://spektrix.com/bardonthebeach/address/1001ADGKSHLJDTDBJQTBMGLLJRLBJCMNN> .
+
+<https://spektrix.com/bardonthebeach/address/1001ADGKSHLJDTDBJQTBMGLLJRLBJCMNN> a
+    schema:PostalAddress;
+  schema:streetAddress "1695 Whyte Ave";
+  schema:addressLocality "Vancouver";
+  schema:addressRegion "BC";
+  schema:postalCode "V6J 5C3";
+  schema:addressCountry "CA" .

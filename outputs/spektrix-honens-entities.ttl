@@ -17,7 +17,7 @@
   schema:location <https://spektrix.com/honens/location/3001AKGPBMSRNCDBJCGBHRDVVQRQLSLMV>;
   schema:organizer <https://spektrix.com/honens/organization/honens>;
   schema:url <https://www.honens.com/events/>;
-  schema:offers _:3158edea6fde40f68403cab77aa543ff3018;
+  schema:offers _:730e84885dc84cf78b248a6808178d012958;
   schema:duration "PT60M";
   schema:endDate "2026-09-11T22:00:00"^^xsd:dateTime .
 
@@ -25,7 +25,7 @@
   schema:name "Honens";
   schema:sameAs <http://kg.artsdata.ca/resource/K2-6383> .
 
-_:3158edea6fde40f68403cab77aa543ff3018 a schema:AggregateOffer;
+_:730e84885dc84cf78b248a6808178d012958 a schema:AggregateOffer;
   schema:lowPrice "10.0";
   schema:priceCurrency "CAD" .
 
@@ -49,11 +49,11 @@ _:3158edea6fde40f68403cab77aa543ff3018 a schema:AggregateOffer;
   schema:location <https://spektrix.com/honens/location/8401ACDNQDNDVRQCTJQRQPHVTKLNTCVJH>;
   schema:organizer <https://spektrix.com/honens/organization/honens>;
   schema:url <https://www.honens.com/events/>;
-  schema:offers _:3158edea6fde40f68403cab77aa543ff3019;
+  schema:offers _:730e84885dc84cf78b248a6808178d012959;
   schema:duration "PT60M";
   schema:endDate "2026-09-13T11:30:00"^^xsd:dateTime .
 
-_:3158edea6fde40f68403cab77aa543ff3019 a schema:AggregateOffer;
+_:730e84885dc84cf78b248a6808178d012959 a schema:AggregateOffer;
   schema:lowPrice "5.0";
   schema:priceCurrency "CAD" .
 
@@ -112,11 +112,11 @@ _:3158edea6fde40f68403cab77aa543ff3019 a schema:AggregateOffer;
   schema:location <https://spektrix.com/honens/location/4801ANHPDLLRCQPPBDBQTRQJMPNKSLKPJ>;
   schema:organizer <https://spektrix.com/honens/organization/honens>;
   schema:url <https://www.honens.com/events/>;
-  schema:offers _:3158edea6fde40f68403cab77aa543ff3020;
+  schema:offers _:730e84885dc84cf78b248a6808178d012960;
   schema:duration "PT60M";
   schema:endDate "2026-09-10T10:00:00"^^xsd:dateTime .
 
-_:3158edea6fde40f68403cab77aa543ff3020 a schema:AggregateOffer;
+_:730e84885dc84cf78b248a6808178d012960 a schema:AggregateOffer;
   schema:lowPrice "10.0";
   schema:priceCurrency "CAD" .
 
@@ -140,11 +140,11 @@ _:3158edea6fde40f68403cab77aa543ff3020 a schema:AggregateOffer;
   schema:location <https://spektrix.com/honens/location/5001ABHHSRBTQRMRKVQTDCNNRTMMJHMGD>;
   schema:organizer <https://spektrix.com/honens/organization/honens>;
   schema:url <https://www.honens.com/events/>;
-  schema:offers _:3158edea6fde40f68403cab77aa543ff3021;
+  schema:offers _:730e84885dc84cf78b248a6808178d012961;
   schema:duration "PT60M";
   schema:endDate "2026-09-13T20:00:00"^^xsd:dateTime .
 
-_:3158edea6fde40f68403cab77aa543ff3021 a schema:AggregateOffer;
+_:730e84885dc84cf78b248a6808178d012961 a schema:AggregateOffer;
   schema:lowPrice "10.0";
   schema:priceCurrency "CAD" .
 
@@ -237,6 +237,34 @@ _:3158edea6fde40f68403cab77aa543ff3021 a schema:AggregateOffer;
   schema:streetAddress "123 MacLeod Trail";
   schema:addressCountry "CA" .
 
+<http://www.spektrix.com/honens/event/45001APSKGSQJNQPLCLJCBDHPHSDJVPSS> a schema:Event;
+  schema:name "Oscar";
+  schema:description """
+
+""";
+  schema:startDate "2027-02-22T18:30:00"^^xsd:dateTime;
+  schema:location <https://spektrix.com/honens/location/401ANPJQJQPQMRSBDNMVNLSPGTRBVQVRH>;
+  schema:organizer <https://spektrix.com/honens/organization/honens>;
+  schema:url <https://www.honens.com/events/>;
+  schema:offers _:730e84885dc84cf78b248a6808178d012962;
+  schema:duration "PT60M";
+  schema:endDate "2027-02-22T19:30:00"^^xsd:dateTime .
+
+_:730e84885dc84cf78b248a6808178d012962 a schema:AggregateOffer;
+  schema:lowPrice "0.0";
+  schema:priceCurrency "CAD" .
+
+<https://spektrix.com/honens/location/401ANPJQJQPQMRSBDNMVNLSPGTRBVQVRH> a schema:Place;
+  schema:name "Bella Concert Hall, Taylor Centre for the Performing Arts";
+  schema:address <https://spektrix.com/honens/address/401ANPJQJQPQMRSBDNMVNLSPGTRBVQVRH> .
+
+<https://spektrix.com/honens/address/401ANPJQJQPQMRSBDNMVNLSPGTRBVQVRH> a schema:PostalAddress;
+  schema:streetAddress "18 Mount Royal Circle SW";
+  schema:addressLocality "Calgary";
+  schema:addressRegion "AB";
+  schema:postalCode "T3E 7N5";
+  schema:addressCountry "CA" .
+
 <http://www.spektrix.com/honens/event/43401ANGGNRSGBLDCHDJCRTGPDLNJKNPG> a schema:Event;
   schema:name "Piano Project YYC: Anastasia Vorotnaya";
   schema:description """
@@ -293,10 +321,10 @@ _:3158edea6fde40f68403cab77aa543ff3021 a schema:AggregateOffer;
   schema:location <https://spektrix.com/honens/location/5401AGJPGHQLLTTGLRDMRHSLBPRNDKDHR>;
   schema:organizer <https://spektrix.com/honens/organization/honens>;
   schema:url <https://www.honens.com/events/>;
-  schema:offers _:3158edea6fde40f68403cab77aa543ff3022;
+  schema:offers _:730e84885dc84cf78b248a6808178d012963;
   schema:duration "PT60M";
   schema:endDate "2026-09-12T11:30:00"^^xsd:dateTime .
 
-_:3158edea6fde40f68403cab77aa543ff3022 a schema:AggregateOffer;
+_:730e84885dc84cf78b248a6808178d012963 a schema:AggregateOffer;
   schema:lowPrice "5.0";
   schema:priceCurrency "CAD" .
